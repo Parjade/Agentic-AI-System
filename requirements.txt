@@ -1,0 +1,13 @@
+groq
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-tavily
+tavily-python
+streamlit
+python-dotenv
+numpy
+scikit-learn
+matplotlib
+pandas
