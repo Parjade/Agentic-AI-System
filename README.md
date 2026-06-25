@@ -62,28 +62,6 @@ Unlike traditional chatbots, this system uses an **LLM-powered planner** to inte
 
 ---
 
-## 🔍 Technical Search Example
-
-<p align="center">
-<img src="assets/search.png" width="900">
-</p>
-
----
-
-## 💻 Code Generation Example
-
-<p align="center">
-<img src="assets/code.png" width="900">
-</p>
-
----
-
-## 🤖 Explanation + Code + Execution
-
-<p align="center">
-<img src="assets/mixed_query.png" width="900">
-</p>
-
 ---
 
 # ⚙️ System Workflow
