@@ -152,9 +152,7 @@ Agentic-AI-System
 └── assets
     ├── architecture.png
     ├── home.png
-    ├── search.png
-    ├── code.png
-    └── mixed_query.png
+   
 ```
 
 ---
